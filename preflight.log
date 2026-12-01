@@ -1,0 +1,11 @@
+# D3D12 probe, prior to the scene runs
+DXGI factory 0x00000000
+adapter enum 0x00000000
+adapter AMD Compatibility Mode
+Direct3D 12 device 0x00000000
+
+# Earlier launch attempt
+wine: could not exec the wine loader
+
+# Earlier crash report, first exception line
+VIctory: unhandled exception 0x80000003 at victory-image-b99f876b74d4a77f.dll+0x5eb1fcc

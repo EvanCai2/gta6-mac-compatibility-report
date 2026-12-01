@@ -1,0 +1,4 @@
+run,distinct_success_cached,distinct_success_new,distinct_failed_compute,distinct_failed_compute_explicit_wave64
+baseline,59,2400,19,15
+warm-cache,2456,71,19,15
+half-scale,2512,39,15,15
